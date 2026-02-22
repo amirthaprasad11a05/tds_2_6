@@ -1,0 +1,16 @@
+name: My First Action
+
+on: [push]  # Triggers on every code push
+
+jobs:
+  test:
+    runs-on: ubuntu-latest  # Free virtual machine (runner) to run on
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4  # Grabs your repo files
+
+      - name: 24ds3000108@ds.study.iitm.ac.in  # Your required step name!
+        run: echo "Hello from Amirtha Prasad's action!"
+
+      - name: List files
+        run: ls -la  # Shows what files are there
